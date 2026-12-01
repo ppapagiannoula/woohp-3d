@@ -1,6 +1,6 @@
-# WOOHP Compact — Gadget Lab
+# WOOHP Compact
 
-A Totally Spies-inspired interactive engineering case study and browser digital twin of a custom battery-powered ESP32-S3 gadget. Built with vanilla JavaScript, Three.js and Vite. The physical device uses C++ / Arduino / PlatformIO and a custom 3D-printed enclosure.
+A Totally Spies-inspired interactive engineering case study and browser digital twin of a custom battery-powered ESP32-S3 gadget. Built with vanilla JavaScript, Three.js and Vite. The physical device uses C++ / PlatformIO and a custom 3D-printed enclosure.
 
 ## Run locally
 
@@ -41,7 +41,3 @@ The browser enclosure is an approximation, not the original CAD mesh.
 The emulator is a JavaScript recreation, not a WebAssembly build of the C++ firmware. Sensor, battery and phone readings are simulated. Weather uses Open-Meteo with the existing Athens coordinates. Settings, mood history, mission progress and discoveries are stored locally. No credentials or API keys are required.
 
 Full firmware parity remains a work in progress, including Snake, PIN changes, activity tracking and the complete BLIP state machine. Browser and hardware comparison testing is required before release.
-
-## GitHub Pages
-
-Push the project to the `main` branch of the `woohp-3d` repository. In Settings → Pages, select GitHub Actions as the source. The included workflow runs tests, builds the site and deploys `dist` on each push. The intended URL is `https://ppapagiannoula.github.io/woohp-3d/`.
